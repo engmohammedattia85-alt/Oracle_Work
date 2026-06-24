@@ -1,3 +1,4 @@
 create table emp(
 empid number;
+name varchar2(500);
 )
