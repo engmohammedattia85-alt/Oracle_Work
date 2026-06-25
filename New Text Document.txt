@@ -3,4 +3,5 @@ empid number;
 name varchar2(500);
 salary number;
 city varchar2(500);
+dept number;
 )
