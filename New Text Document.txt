@@ -4,4 +4,5 @@ name varchar2(500);
 salary number;
 city varchar2(500);
 dept_id number;
+loc varchar2(5000);
 )
