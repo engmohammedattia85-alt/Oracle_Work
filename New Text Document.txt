@@ -2,4 +2,5 @@ create table emp(
 empid number;
 name varchar2(500);
 salary number;
+city varchar2(500);
 )
